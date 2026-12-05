@@ -1,1 +1,0 @@
-print("hello, snippets. File: \(#file)")

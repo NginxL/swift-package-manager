@@ -1,3 +1,0 @@
-import Greeter
-
-print(greet())

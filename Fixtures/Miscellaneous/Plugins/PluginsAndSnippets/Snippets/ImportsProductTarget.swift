@@ -1,3 +1,0 @@
-import MyLib
-
-libraryCall()
